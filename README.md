@@ -14,8 +14,7 @@ A MATLAB simulation modeling a noisy UAV barometric altitude sensor and applying
 ### Installation & Usage
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   (https://github.com/ender-eren/UAV-Barometer-Sensor-Noise-Filtering-Simulation-MATLAB-.git)
    ```
 2. Open **MATLAB** and navigate to the project directory.
 3. Open `barometer_sensor_filtering.m` in the editor and click **Run**, or execute the following command in the MATLAB Command Window:
